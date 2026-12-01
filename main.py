@@ -9,7 +9,8 @@ import os
 
 EXCUSE = (
     "I missed standup because my parrot learned my voice, joined the call "
-    "as me, and told the team I was 'in deep focus' while I was still asleep."
+    "as me, and delivered my update so well the team gave me the tricky "
+    "ticket while I was still asleep."
 )
 
 
